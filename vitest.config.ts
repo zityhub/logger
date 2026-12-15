@@ -6,6 +6,7 @@ export default defineConfig({
     exclude: [...configDefaults.exclude],
     environment: 'node',
     testTimeout: 5000,
-    isolate: false
+    isolate: false,
+    clearMocks: false
   }
 })
